@@ -1,0 +1,6 @@
+{
+  "name": "SmartStudy AI",
+  "description": "SmartStudy AI – Your Personal AI Learning Assistant. Convert study notes into personalized flashcards, practice quizzes, simple topic explanations, flowcharts, and mind maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
